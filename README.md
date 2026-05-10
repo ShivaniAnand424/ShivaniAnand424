@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Shivani Anand 👋
 
-<!--
-**ShivaniAnand424/ShivaniAnand424** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE (Data Science & Analytics) Student  
+🎓 Ramdeobaba University, Nagpur  
+📊 Interested in Data Analytics, Machine Learning, and Web Development
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- MySQL
+- Pandas & NumPy
+- Scikit-learn
+- HTML & CSS
+- Excel
+- Flask
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+### 🌐 Jyeshtha Nagrik Pratishthan NGO Website
+A full-stack NGO website built using Flask and MySQL.  
+🔗 Live Demo: https://ngo-r2xg.onrender.com
+
+### 📈 AI Job Market Salary Prediction
+Machine learning project for salary classification with 94% accuracy using Logistic Regression.
+
+## GitHub Repositories
+- NGO Website Project
+- AI Job Market Project
+
+## Contact
+📧 shivanianand424@gmail.com
