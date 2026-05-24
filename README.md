@@ -12,6 +12,7 @@
 - HTML & CSS
 - Excel
 - Flask
+- N8N
 
 ## Projects
 ### 🌐 Jyeshtha Nagrik Pratishthan NGO Website
